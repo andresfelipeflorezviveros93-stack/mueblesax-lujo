@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AX | Inicio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+:root{
+--dorado:#c6a75e;
+--negro:#111;
+}
+
+body{background:white;color:var(--negro);}
+
+/* NAVBAR */
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+border-bottom:1px solid #eee;
+}
+
+.logo{
+font-size:35px;
+font-weight:700;
+}
+
+.logo span{
+display:block;
+font-size:12px;
+letter-spacing:2px;
+color:var(--dorado);
+}
+
+nav a{
+margin-left:30px;
+text-decoration:none;
+color:black;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{color:var(--dorado);}
+
+/* HERO */
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+url('https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.btn{
+background:var(--dorado);
+padding:12px 30px;
+color:black;
+text-decoration:none;
+font-weight:bold;
+border-radius:5px;
+}
+
+footer{
+background:var(--negro);
+color:white;
+text-align:center;
+padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+<div class="logo">
+AX
+<span>LUJO AL MEJOR PRECIO</span>
+</div>
+
+<nav>
+<a href="index.html">Inicio</a>
+<a href="servicios.html">Servicios</a>
+<a href="productos.html">Productos</a>
+</nav>
+</div>
+
+<section class="hero">
+<div>
+<h1>Muebles Modernos y Elegantes</h1>
+<a href="productos.html" class="btn">Ver Productos</a>
+</div>
+</section>
+
+<footer>
+© 2026 AX - Todos los derechos reservados
+</footer>
+
+</body>
+</html>
